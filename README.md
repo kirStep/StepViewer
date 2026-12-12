@@ -31,6 +31,6 @@ See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt),
 
 ## Donations
 StepViewer is free to use. If it saved you time, you can buy the author a latte — donations are welcome but are not a condition of use:
-- **Boosty** (Recommended, supports international & RU cards): https://boosty.to/kirstep
+- **Boosty** (Recommended, supports international & RU cards): https://boosty.to/kirstep/donate
 - **YooMoney** (Fastest for RU users): https://yoomoney.ru/to/4100119708919153
 - **GitHub Profile**: https://github.com/kirStep
