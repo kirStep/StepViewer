@@ -1,0 +1,36 @@
+A portable, lightweight 3D/CAD viewer for Windows.
+
+Author: **KirStep** — https://github.com/kirStep
+
+## License
+
+StepViewer is distributed under the **BSD 3-Clause License**.
+See [LICENSE.txt](LICENSE.txt) for the full terms.
+
+In short:
+- You may use, modify, and redistribute StepViewer, including for
+  commercial purposes, provided that you retain the copyright notice and
+  the license text, and do not use the author's name to endorse derived
+  products without permission.
+- The author is not liable for any damage, data loss, or consequences
+  arising from the use of the software, including reckless or improper
+  use. The user assumes full responsibility for any actions performed
+  with the software.
+
+Third-party components are distributed under their own licenses:
+- OCCT — LGPL 2.1 with OCCT Exception
+- Dear ImGui — MIT
+- GLFW — zlib
+- stb — MIT
+- msf_gif — MIT
+- nfde — zlib
+
+See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt),
+[LICENSE-LGPL-2.1.txt](LICENSE-LGPL-2.1.txt), and
+[LICENSE-OCCT-EXCEPTION.txt](LICENSE-OCCT-EXCEPTION.txt) for the full texts.
+
+## Donations
+StepViewer is free to use. If it saved you time, you can buy the author a latte — donations are welcome but are not a condition of use:
+- **Boosty** (Recommended, supports international & RU cards): https://boosty.to/kirstep
+- **YooMoney** (Fastest for RU users): https://yoomoney.ru/to/4100119708919153
+- **GitHub Profile**: https://github.com/kirStep
