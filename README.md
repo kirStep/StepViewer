@@ -17,7 +17,7 @@ Author: KirStep — — https://github.com/kirStep
   ```bash
   "xattr -cr Step_Viewer"
   
-   License:
+- License:
 StepViewer is distributed under the BSD 3-Clause License.
 See [LICENSE.txt](LICENSE.txt) for the full terms.
 
