@@ -15,7 +15,7 @@ Author: KirStep — — https://github.com/kirStep
 - Unpack the archive (StepViewer-v2.4.0-macos-x64.tar.gz) and double-click `StepViewer.app`.
 - Because the app is ad-hoc signed, Gatekeeper may block the first launch. Clear the quarantine flag in Terminal before opening:
   ```bash
-  xattr -cr Step_Viewer
+  "xattr -cr Step_Viewer"
   
    License:
 StepViewer is distributed under the BSD 3-Clause License.
