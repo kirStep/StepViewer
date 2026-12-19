@@ -1,10 +1,19 @@
-A portable, lightweight 3D/CAD viewer for Windows.
+    StepViewer v2.4
 
-Author: **KirStep** — https://github.com/kirStep
+A portable, lightweight 3D/CAD viewer for Windows and Linux (x64).
 
-## License
+Author: KirStep — — https://github.com/kirStep
 
-StepViewer is distributed under the **BSD 3-Clause License**.
+   Platform Requirements
+
+- Windows (x64): Windows 10 / 11 with OpenGL 3.3+ compatible GPU.
+- Linux (x64): X11 display server (or Wayland with "XWayland" enabled), OpenGL 3.3+ drivers, and GTK 3 (`libgtk-3-0`) for native file dialogs.
+  - Extract the archive and run `./StepViewer` from the extracted folder.
+  - Pure Wayland sessions without XWayland are not supported because OpenCASCADE (`Xw_Window`) requires X11/GLX.
+
+   License:
+
+StepViewer is distributed under the BSD 3-Clause License.
 See [LICENSE.txt](LICENSE.txt) for the full terms.
 
 In short:
@@ -31,6 +40,6 @@ See [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt),
 
 ## Donations
 StepViewer is free to use. If it saved you time, you can buy the author a latte — donations are welcome but are not a condition of use:
-- **Boosty** (Recommended, supports international & RU cards): https://boosty.to/kirstep/donate
-- **YooMoney** (Fastest for RU users): https://yoomoney.ru/to/4100119708919153
-- **GitHub Profile**: https://github.com/kirStep
+- Boosty: https://boosty.to/kirstep
+- YooMoney: https://yoomoney.ru/to/4100119708919153
+- GitHub Profile: https://github.com/kirStep
