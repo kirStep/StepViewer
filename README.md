@@ -7,12 +7,17 @@ Author: KirStep — — https://github.com/kirStep
    Platform Requirements
 
 - Windows (x64): Windows 10 / 11 with OpenGL 3.3+ compatible GPU.
-- Linux (x64): X11 display server (or Wayland with "XWayland" enabled), OpenGL 3.3+ drivers, and GTK 3 (`libgtk-3-0`) for native file dialogs.
-  - Extract the archive and run `./StepViewer` from the extracted folder.
+- Linux (x64): X11 display server (or Wayland with "XWayland" enabled), OpenGL 3.3+ drivers, and GTK 3 (libgtk-3-0) for native file dialogs.
+  - Extract the archive and run ./StepViewer from the extracted folder.
   - Pure Wayland sessions without XWayland are not supported because OpenCASCADE (`Xw_Window`) requires X11/GLX.
-
+- macOS (x64)
+- macOS 11.0 Big Sur or newer (Intel x64, or Apple Silicon via Rosetta 2) with OpenGL 3.2+ support.
+- Unpack the archive (StepViewer-v2.4.0-macos-x64.tar.gz) and double-click `StepViewer.app`.
+- Because the app is ad-hoc signed, Gatekeeper may block the first launch. Clear the quarantine flag in Terminal before opening:
+  ```bash
+  xattr -cr Step_Viewer
+  
    License:
-
 StepViewer is distributed under the BSD 3-Clause License.
 See [LICENSE.txt](LICENSE.txt) for the full terms.
 
